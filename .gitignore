@@ -1,0 +1,22 @@
+# build output
+/target/
+
+# music and discs used for testing, which are usually copyrighted
+*.mp3
+*.flac
+*.pcm
+
+# a file left behind if a rip was interrupted by a crash
+.cd-ripper-*.tmp
+
+# editors
+.idea/
+.vscode/
+*.swp
+
+# operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cargo.lock is not listed on purpose. applications should commit it
