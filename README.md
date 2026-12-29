@@ -47,7 +47,6 @@ Type the artist, the album or both, and select **Look up**. It then searches by 
 | | MP3 | FLAC |
 |---|---|---|
 | Sound | 320 kbps, which discards some detail | An exact copy of what the drive read |
-| BPM Analyser, Lyrics Player, Lyrics Sync | Works | Doesn't work |
 
 ## What is sent
 
